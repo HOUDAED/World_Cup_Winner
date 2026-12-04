@@ -21,3 +21,5 @@ Ce journal sert de base au document de démarche (2 pages) et à la préparation
 **Questions possibles du jury**
 - *Pourquoi un environnement virtuel ?* → Isoler les dépendances et garantir les mêmes versions pour tous.
 - *Comment relancer votre projet sur une autre machine ?* → Suivre le README : créer le venv, `pip install -r requirements.txt`, lancer les scripts.
+![alt text](image.png)
+
