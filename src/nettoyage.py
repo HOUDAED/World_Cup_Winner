@@ -10,7 +10,7 @@ OUTPUT_FILE = ROOT / "data" / "processed" / "matches.csv"
 
 def load() -> pd.DataFrame:
     if not RAW_FILE.exists():
-        sys.exit("Erreur : data/raw/results.csv introuvable. Lance d'abord : python -m src.download")
+                sys.exit("Erreur : data/raw/results.csv introuvable. Lance d'abord : python -m src.telechargement")
     return pd.read_csv(RAW_FILE)
 
 
